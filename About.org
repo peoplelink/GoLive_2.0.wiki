@@ -1,0 +1,13 @@
+**# GOLIVE 2.0**
+
+**### SCOPE OF THE PROJECT:**
+
+Project Scope is part of project planning that involves determining and documenting a list of project goals, deliverables, features, functions, tasks, deadlines and ultimately costs. In other words, it is what needs to be achieved and the work that must be done to deliver a project.
+
+The main scope of this project is to *provide communication between the Original Equipment Manufacturer(OEM) and the Partners*. OEM is a company that sells products such as software and hardware and the OEM gives complete training about the product to the partners.
+
+The main objective of the product is to provide the training to the OEM Partners about the products like the description of the product, the functionality of the product, the purpose of the product, etc.
+
+
+
+
