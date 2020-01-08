@@ -10,7 +10,7 @@ After processing of signup...
 
 **Parameters:**
 
-     **Required         Name           Type            Description **
+     Required           Name           Type            Description
      Yes                Email ID       String          The identifier the user uses to Sign in to his/her account.
      Yes                Password       String          The password the user uses to Sign in to his/her account.
                                                        Empty passwords are invalid and are not excepted.
@@ -20,6 +20,7 @@ When signing in with the user name and password, you will either sign indirectly
 The user object returned from Auth. sign will contain challenge name and challenge para if the user needs to pass those challenges. You can call corresponding functions based on those two parameters
 
 **Using API:**
+
 The /SignIn endpoint signs the user in. It loads the SignIn page and presents the authentication options configured for the client to the user. 
 
 
