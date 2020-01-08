@@ -25,6 +25,19 @@ The /SignIn endpoint signs the user in. It loads the SignIn page and presents th
 
 
 **Adding a Mobile App to Amazon Cognito User Pool**
+
+An Android App & iOS App: With Amazon Cognito user pools, you can enable your mobile app users to sign in. You can change passwords for authenticated users and initiate forgotten password flows for unauthenticated users.
+
+**GET/SignIn**
+The user pool client makes this request through a GoLive App.
+
+     _Request Parameters:_
+       user_id         required
+       redirect_url    required
+       response_type   required
+       state           optional but strongly recommended
+       scope           optional
+
          
      
  
