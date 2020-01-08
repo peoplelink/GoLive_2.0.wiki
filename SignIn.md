@@ -31,7 +31,8 @@ An Android App & iOS App: With Amazon Cognito user pools, you can enable your mo
 **GET/SignIn**
 The user pool client makes this request through a GoLive App.
 
-     _Request Parameters:_
+     Request Parameters:
+
        user_id         required
        redirect_url    required
        response_type   required
